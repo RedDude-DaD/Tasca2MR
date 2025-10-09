@@ -5,7 +5,7 @@
 body {
   background-color: rgb(220, 246, 255);
 }
-#header {
+#titulo {
   width: 95%;
   height: 126px;
   text-align: center;
@@ -21,13 +21,13 @@ body {
     rgba(83, 204, 237, 1) 100%
   );
 }
-#header h1 {
+#titulo h1 {
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
   font-weight: 80;
   font-style: italic;
   font-size: 50px;
 }
-#body {
+#cuerpo {
   width: 95%;
   margin: auto;
   margin-top: 20px;
@@ -74,7 +74,7 @@ body {
   border-radius: 10px;
   margin: auto;
 }
-#footer {
+#pie {
   width: 95%;
   height: 126px;
   text-align: center;
@@ -90,7 +90,7 @@ body {
     rgba(83, 204, 237, 1) 100%
   );
 }
-#footer h3 {
+#pie h3 {
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
   font-weight: lighter;
   font-style: italic;
