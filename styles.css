@@ -32,7 +32,7 @@ body {
   margin: auto;
   margin-top: 20px;
   padding: 20px;
-  background: rgb(169, 253, 42) ;
+  background: rgb(113, 181, 224);
   border-radius: 30px;
 }
 #lvl1,
@@ -50,6 +50,13 @@ body {
   margin: 20px;
   width: 550px;
   height: 100%;
+  background: #5b9b2a;
+  background: radial-gradient(
+    circle,
+    rgba(91, 155, 42, 1) 0%,
+    rgba(87, 199, 133, 1) 49%,
+    rgba(83, 237, 127, 1) 100%
+  );
 }
 .article h2 {
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
@@ -85,7 +92,7 @@ body {
 }
 #footer h3 {
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
-  font-weight:lighter;
+  font-weight: lighter;
   font-style: italic;
   font-size: 40px;
 }
